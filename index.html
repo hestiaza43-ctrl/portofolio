@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Portfolio — Web Developer</title>
+  <meta name="description" content="Portfolio Web Developer — contoh dibuat dengan HTML, CSS, dan JS.">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="#home">Hestiaza</a>
+
+      <nav id="nav" class="nav">
+        <a href="#home" class="nav-link">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button id="themeToggle" aria-label="Toggle dark mode" class="btn-icon">🌓</button>
+        <button id="menuToggle" aria-label="Toggle menu" class="btn-icon menu-btn">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section id="home" class="hero">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <h1>Hai, saya Hestiaza.<br><span class="accent">Web Developer</span></h1>
+          <p>Saya membuat website yang cepat, responsif, dan mudah digunakan. Spesialis: HTML, CSS, JavaScript, dan pengalaman dengan framework modern.</p>
+          <div class="hero-cta">
+            <a class="btn" href="#projects">Lihat Projek</a>
+            <a class="btn btn-outline" href="#contact">Kontak Saya</a>
+          </div>
+        </div>
+        <div class="hero-card">
+          <!-- Simple SVG illustration -->
+          <svg viewBox="0 0 300 200" class="hero-svg" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Ilustrasi development">
+            <rect x="10" y="10" rx="12" ry="12" width="280" height="180" fill="url(#g)"/>
+            <defs>
+              <linearGradient id="g" x1="0" x2="1">
+                <stop stop-color="#7b61ff" offset="0"/>
+                <stop stop-color="#5ec3ff" offset="1"/>
+              </linearGradient>
+            </defs>
+            <g fill="#fff" opacity="0.9">
+              <rect x="30" y="34" width="240" height="18" rx="4"/>
+              <rect x="30" y="64" width="200" height="18" rx="4"/>
+              <rect x="30" y="94" width="160" height="18" rx="4"/>
+            </g>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section">
+      <div class="container reveal">
+        <h2 class="section-title">About</h2>
+        <div class="about-grid">
+          <div>
+            <p>Saya seorang web developer yang berfokus pada pengalaman pengguna dan performa. Saya membangun antarmuka yang bersih dan fungsional, serta memastikan website dapat bekerja baik di berbagai perangkat.</p>
+            <ul>
+              <li>Lokasi: Indonesia</li>
+              <li>Pengalaman: 2+ tahun</li>
+              <li>Bekerja dengan: HTML, CSS, JS, React, Node.js (opsional)</li>
+            </ul>
+            <a class="btn" href="#contact">Mari bekerjasama</a>
+          </div>
+          <div class="about-card">
+            <h3>Skill utama</h3>
+            <p>Front-end development, responsive design, optimasi performa, aksesibilitas dasar (a11y), dan deployment.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section alt">
+      <div class="container reveal">
+        <h2 class="section-title">Skills</h2>
+        <div class="skills-grid">
+          <div class="skill">
+            <h4>HTML</h4>
+            <div class="bar"><span style="width: 95%"></span></div>
+          </div>
+          <div class="skill">
+            <h4>CSS / SCSS</h4>
+            <div class="bar"><span style="width: 90%"></span></div>
+          </div>
+          <div class="skill">
+            <h4>JavaScript</h4>
+            <div class="bar"><span style="width: 85%"></span></div>
+          </div>
+          <div class="skill">
+            <h4>React</h4>
+            <div class="bar"><span style="width: 70%"></span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section">
+      <div class="container reveal">
+        <h2 class="section-title">Projects</h2>
+        <p class="muted">Beberapa karya saya. Klik untuk melihat detail atau demo (jika tersedia).</p>
+
+        <div class="projects-grid">
+          <!-- Project card 1 -->
+          <article class="project-card">
+            <div class="thumb">
+              <svg viewBox="0 0 400 200" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <rect width="400" height="200" rx="12" fill="#7b61ff"/>
+                <circle cx="320" cy="60" r="24" fill="#fff" opacity="0.15"/>
+                <rect x="24" y="44" width="220" height="18" rx="5" fill="#fff" opacity="0.18"/>
+                <rect x="24" y="80" width="160" height="12" rx="4" fill="#fff" opacity="0.12"/>
+              </svg>
+            </div>
+            <div class="project-body">
+              <h3>Landing Page Modern</h3>
+              <p>Landing page responsif yang dioptimasi untuk konversi, dengan animasi ringan dan performa baik.</p>
+              <div class="project-tags">
+                <span>HTML</span><span>CSS</span><span>JS</span>
+              </div>
+              <div class="project-actions">
+                <a class="btn btn-sm" href="#" aria-label="Lihat detail">Detail</a>
+                <a class="btn btn-sm btn-outline" href="#" aria-label="Demo">Demo</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project card 2 -->
+          <article class="project-card">
+            <div class="thumb">
+              <svg viewBox="0 0 400 200" xmlns="http://www.w3.org/2000/svg">
+                <rect width="400" height="200" rx="12" fill="#5ec3ff"/>
+                <rect x="24" y="34" width="140" height="18" rx="4" fill="#fff" opacity="0.16"/>
+                <rect x="24" y="64" width="200" height="12" rx="4" fill="#fff" opacity="0.12"/>
+              </svg>
+            </div>
+            <div class="project-body">
+              <h3>Dashboard Admin</h3>
+              <p>Prototype dashboard dengan layout grid, filtering, dan visualisasi data dasar.</p>
+              <div class="project-tags">
+                <span>React</span><span>CSS</span><span>API</span>
+              </div>
+              <div class="project-actions">
+                <a class="btn btn-sm" href="#">Detail</a>
+                <a class="btn btn-sm btn-outline" href="#">Repo</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project card 3 -->
+          <article class="project-card">
+            <div class="thumb">
+              <svg viewBox="0 0 400 200" xmlns="http://www.w3.org/2000/svg">
+                <rect width="400" height="200" rx="12" fill="#ffd166"/>
+                <rect x="24" y="44" width="220" height="18" rx="5" fill="#ffffff" opacity="0.18"/>
+                <rect x="24" y="84" width="160" height="12" rx="4" fill="#fff" opacity="0.12"/>
+              </svg>
+            </div>
+            <div class="project-body">
+              <h3>Portfolio Interaktif</h3>
+              <p>Portfolio pribadi dengan interaksi dan animasi kecil untuk menampilkan keahlian.</p>
+              <div class="project-tags">
+                <span>HTML</span><span>JS</span>
+              </div>
+              <div class="project-actions">
+                <a class="btn btn-sm" href="#">Detail</a>
+                <a class="btn btn-sm btn-outline" href="#">Live</a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section alt">
+      <div class="container reveal">
+        <h2 class="section-title">Contact</h2>
+        <div class="contact-grid">
+          <div>
+            <p>Ingin bekerja sama atau butuh bantuan untuk proyek web Anda? Kirim pesan via email atau gunakan form di samping.</p>
+            <ul class="contact-list">
+              <li>Email: <a href="mailto:youremail@example.com">youremail@example.com</a></li>
+              <li>LinkedIn: <a href="#" target="_blank" rel="noopener">linkedin.com/in/username</a></li>
+              <li>GitHub: <a href="#" target="_blank" rel="noopener">github.com/username</a></li>
+            </ul>
+          </div>
+          <form class="contact-form" onsubmit="handleContact(event)">
+            <label>
+              Nama
+              <input type="text" name="name" required placeholder="Nama Anda">
+            </label>
+            <label>
+              Email
+              <input type="email" name="email" required placeholder="email@domain.com">
+            </label>
+            <label>
+              Pesan
+              <textarea name="message" rows="5" required placeholder="Tuliskan pesan Anda..."></textarea>
+            </label>
+            <div class="form-actions">
+              <button class="btn" type="submit">Kirim</button>
+              <button class="btn btn-outline" type="reset">Reset</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Hestiaza. All rights reserved.</p>
+      <div class="social">
+        <a href="#" aria-label="GitHub">GitHub</a>
+        <a href="#" aria-label="LinkedIn">LinkedIn</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
